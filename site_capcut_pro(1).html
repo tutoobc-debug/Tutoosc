@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CapCut Pro — Oferta Especial</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      background:#020607;
+      color:#fff;
+      overflow-x:hidden;
+    }
+    body:before{
+      content:"";
+      position:fixed;inset:0;pointer-events:none;
+      background:
+        radial-gradient(circle at 75% 20%,rgba(0,229,255,.16),transparent 28%),
+        radial-gradient(circle at 20% 75%,rgba(0,229,255,.08),transparent 30%);
+    }
+    .wrap{max-width:1100px;margin:auto;padding:22px}
+    header{display:flex;justify-content:space-between;align-items:center;padding:12px 0 28px}
+    .logo{font-size:25px;font-weight:800;letter-spacing:-1px}
+    .pro{color:#08ddff;border:1px solid #08ddff;border-radius:8px;padding:5px 10px;margin-left:6px}
+    .hero{
+      display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center;
+      min-height:650px;
+    }
+    .tag{display:inline-block;color:#00e5ff;border:1px solid #00e5ff;border-radius:30px;padding:9px 15px;font-size:13px;font-weight:700;margin-bottom:18px}
+    h1{font-size:clamp(48px,8vw,88px);line-height:.88;letter-spacing:-4px}
+    h1 span{color:#08ddff}
+    .subtitle{font-size:25px;font-weight:800;margin:28px 0 12px}
+    .desc{color:#b8c5c8;font-size:17px;line-height:1.6;max-width:560px}
+    .features{display:grid;gap:13px;margin:28px 0}
+    .feature{display:flex;gap:13px;align-items:center;color:#eefbfc;font-weight:700}
+    .icon{width:40px;height:40px;border:1px solid #00e5ff;border-radius:10px;display:grid;place-items:center;color:#00e5ff;font-size:20px;box-shadow:0 0 16px rgba(0,229,255,.12)}
+    .phone{
+      position:relative;max-width:360px;margin:auto;padding:13px;border-radius:42px;
+      background:linear-gradient(145deg,#1c2426,#030506 65%);
+      border:2px solid #6b7779;box-shadow:0 0 55px rgba(0,229,255,.28),0 30px 90px #000;
+      transform:rotate(4deg);
+    }
+    .screen{border-radius:31px;overflow:hidden;background:#071012;border:1px solid #111}
+    .screen-top{height:46px;padding:12px;display:flex;justify-content:space-between;font-size:11px;color:#ddd}
+    .preview{
+      height:300px;display:grid;place-items:center;
+      background:
+        linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.7)),
+        radial-gradient(circle at 65% 35%,#155c76,transparent 18%),
+        linear-gradient(135deg,#071b22,#102c39 48%,#020608);
+    }
+    .preview .mark{font-size:68px;color:#fff;text-shadow:0 0 30px #00e5ff}
+    .timeline{height:120px;padding:14px;background:#05090a}
+    .clips{display:flex;gap:5px;margin-top:12px}
+    .clip{height:45px;flex:1;background:linear-gradient(135deg,#0d5364,#172b31);border-radius:5px}
+    .tools{display:flex;justify-content:space-around;padding:17px 4px;font-size:11px;color:#ddd}
+    .offer{
+      margin-top:15px;border:1px solid #00e5ff;border-radius:22px;padding:24px;
+      background:linear-gradient(145deg,rgba(0,229,255,.08),rgba(0,0,0,.25));
+      box-shadow:0 0 30px rgba(0,229,255,.08)
+    }
+    .old{text-decoration:line-through;color:#8c999b;font-size:21px}
+    .price{font-size:55px;font-weight:900;color:#08ddff;line-height:1}
+    .month{font-size:16px;color:#cbd6d8;margin:8px 0 18px}
+    .buy{
+      display:block;text-align:center;text-decoration:none;color:#001014;background:#08ddff;
+      padding:17px;border-radius:12px;font-size:18px;font-weight:900;
+      box-shadow:0 0 25px rgba(0,229,255,.35);transition:.2s
+    }
+    .buy:hover{transform:translateY(-2px);box-shadow:0 0 35px rgba(0,229,255,.55)}
+    .support{margin-top:14px;text-align:center;color:#aebabc;font-size:13px}
+    .section{padding:70px 0}
+    .section h2{text-align:center;font-size:34px;margin-bottom:35px}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .card{border:1px solid #12373d;border-radius:18px;padding:25px;background:#061012;text-align:center}
+    .card b{display:block;color:#08ddff;font-size:28px;margin-bottom:10px}
+    .card p{color:#aebabc;line-height:1.5}
+    .faq{max-width:800px;margin:auto;display:grid;gap:12px}
+    details{background:#061012;border:1px solid #12373d;border-radius:13px;padding:17px}
+    summary{cursor:pointer;font-weight:800}
+    details p{color:#aebabc;margin-top:12px;line-height:1.5}
+    footer{text-align:center;padding:35px 0;color:#718083;border-top:1px solid #0d292e;font-size:13px}
+    @media(max-width:800px){
+      .hero{grid-template-columns:1fr;min-height:auto;padding:35px 0}
+      .phone{max-width:300px}
+      .cards{grid-template-columns:1fr 1fr}
+      h1{letter-spacing:-2px}
+    }
+    @media(max-width:480px){.wrap{padding:16px}.cards{grid-template-columns:1fr}.subtitle{font-size:21px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">✦ CapCut <span class="pro">PRO</span></div>
+      <div style="font-size:12px;color:#8fa0a3">SUPORTE 9H ÀS 20H</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <div class="tag">🔥 OFERTA ESPECIAL</div>
+          <h1>CAPCUT<br><span>PRO</span></h1>
+          <div class="subtitle">EDIÇÃO PROFISSIONAL NO SEU CELULAR!</div>
+          <p class="desc">Leve seus vídeos para outro nível com recursos premium, efeitos, filtros e ferramentas avançadas.</p>
+
+          <div class="features">
+            <div class="feature"><div class="icon">♛</div>Todos os recursos premium</div>
+            <div class="feature"><div class="icon">4K</div>Exportação em alta qualidade</div>
+            <div class="feature"><div class="icon">★</div>Efeitos, transições e filtros</div>
+            <div class="feature"><div class="icon">☁</div>Armazenamento na nuvem</div>
+            <div class="feature"><div class="icon">✓</div>Suporte das 9h às 20h</div>
+          </div>
+
+          <div class="offer">
+            <div class="old">De R$ 99,90</div>
+            <div class="price">R$ 34,90</div>
+            <div class="month">Plano de 1 mês</div>
+            <!-- TROQUE o # pelo seu link de checkout -->
+            <a class="buy" href="https://pay.cakto.com.br/tqdup7q_854045?affiliate=QRTNwMwY">🔥 COMPRAR AGORA</a>
+            <div class="support">Pagamento seguro • Atendimento das 9h às 20h</div>
+          </div>
+        </div>
+
+        <div class="phone">
+          <div class="screen">
+            <div class="screen-top"><span>✕</span><b>1080P ▾</b><strong style="color:#08ddff">Exportar</strong></div>
+            <div class="preview"><div class="mark">✦</div></div>
+            <div class="timeline">
+              <small style="color:#78898c">00:02 / 00:10</small>
+              <div class="clips"><div class="clip"></div><div class="clip"></div><div class="clip"></div><div class="clip"></div></div>
+            </div>
+            <div class="tools"><span>✂<br>Editar</span><span>♪<br>Áudio</span><span>T<br>Texto</span><span>☆<br>Efeitos</span><span>◌<br>Filtros</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Por que escolher o <span style="color:#08ddff">Pro?</span></h2>
+        <div class="cards">
+          <div class="card"><b>♛</b><p>Recursos premium para deixar seus vídeos mais profissionais.</p></div>
+          <div class="card"><b>4K</b><p>Qualidade de exportação para seus melhores conteúdos.</p></div>
+          <div class="card"><b>★</b><p>Efeitos e ferramentas para criar vídeos incríveis.</p></div>
+          <div class="card"><b>9–20</b><p>Suporte disponível das 9h às 20h.</p></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Perguntas frequentes</h2>
+        <div class="faq">
+          <details><summary>Como recebo o acesso?</summary><p>Após a confirmação do pagamento, siga as instruções enviadas pelo vendedor.</p></details>
+          <details><summary>Qual é o período do plano?</summary><p>Este anúncio corresponde ao plano de 1 mês.</p></details>
+          <details><summary>Quando posso falar com o suporte?</summary><p>O atendimento funciona das 9h às 20h.</p></details>
+          <details><summary>Como faço para comprar?</summary><p>Clique no botão “Comprar Agora” e siga as etapas do checkout.</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2026 • CapCut Pro • Atendimento das 9h às 20h</footer>
+  </div>
+</body>
+</html>
